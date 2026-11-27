@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Stationery Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="scrpit.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <h1>Mini Stationery Shop </h1>
+        <p>Simple things for your everyday work</p>
+    </header>
+
+    <main class="container">
+        <section>
+            <h2>Our Products</h2>
+            <div id="products" class="products"></div>
+        </section>
+
+        <section class="cart-section">
+            <h2>Your Shopping Cart </h2>
+            <p id="cart-count">0 items</p>
+
+            <div id="cart-items"></div>
+
+            <div class="totals">
+                <p>Subtotal: <strong id="subtotal">₹0.00</strong></p>
+                <p>Delivery: <strong id="delivery">₹0.00</strong></p>
+                <h3>Total: <span id="total">₹0.00</span></h3>
+            </div>
+
+            <button id="checkout-btn" class="checkout-btn">
+                Preview Checkout
+            </button>
+        </section>
+    </main>
+
+    <dialog id="checkout-dialog">
+        <div class="dialog-content">
+            <h2>Order Preview </h2>
+            <p>This is a demonstration. No payment will be taken.</p>
+
+            <div id="order-summary"></div>
+
+            <button id="close-dialog" class="close-btn">
+                Close
+            </button>
+        </div>
+    </dialog>
+
+    <footer>
+        <p>Mini Shop Project | Built with HTML, CSS and JavaScript</p>
+    </footer>
+
+</body>
+</html>
